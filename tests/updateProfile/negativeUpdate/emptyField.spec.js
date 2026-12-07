@@ -1,5 +1,4 @@
 import { test } from '../../_fixtures/fixtures';
-// import { registerUser } from '../../../src/ui/actions/auth/registerUser';
 import * as errors from '../../../src/ui/constants/updateErrorMessages';
 
 const testParameters = [
@@ -10,10 +9,6 @@ const testParameters = [
   { field: 'state', message: errors.STATE_REQUIRED },
   { field: 'zipCode', message: errors.ZIP_CODE_REQUIRED },
 ]
-
-// test.beforeEach(async ({ registerPage, user, logger }) => {
-//   await registerUser(registerPage, logger, user);
-// });
 
 testParameters.forEach(({ field, message }) => {
   test(`Update profile with empty ${field}`, async ({ 

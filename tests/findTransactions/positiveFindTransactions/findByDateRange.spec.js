@@ -8,12 +8,7 @@ import { shiftDate } from '../../../src/common/testData/shiftDate';
 
 let fromAccount;
 
-test.beforeEach(async ({ 
-  registerPage, 
-  openAccountPage, 
-  user, 
-  logger }) => {
-  // await registerUser(registerPage, logger, user);
+test.beforeEach(async ({ openAccountPage }) => {
   await openAccountPage.open();
   fromAccount = await openAccountPage.getFirstFromAccount();
 });

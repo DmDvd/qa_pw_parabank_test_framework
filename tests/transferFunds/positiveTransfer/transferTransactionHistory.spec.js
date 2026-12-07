@@ -1,5 +1,4 @@
 import { test } from '../../_fixtures/fixtures';
-// import { registerUser } from '../../../src/ui/actions/auth/registerUser';
 import { ACCOUNT_TYPES } from '../../../src/ui/constants/accountType';
 import { TRANSFER_AMOUNT } from '../../../src/ui/constants/sumCount';
 import { priceFormatStr } from '../../../src/common/helpers/priceFormatters';
@@ -10,8 +9,7 @@ import { TRANSACTION_SENT,
 let fromAccount;
 let toAccount;
 
-test.beforeEach(async ({ registerPage, openAccountPage, user, logger }) => {
-  // await registerUser(registerPage, logger, user);
+test.beforeEach(async ({  openAccountPage }) => {
 
   await openAccountPage.open();
   fromAccount = await openAccountPage.getFirstFromAccount();

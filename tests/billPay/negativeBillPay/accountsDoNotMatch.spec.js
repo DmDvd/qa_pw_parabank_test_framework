@@ -1,11 +1,6 @@
 import { test } from '../../_fixtures/fixtures';
-// import { registerUser } from '../../../src/ui/actions/auth/registerUser';
 import { ACCOUNT_DID_NOT_MATCH } from '../../../src/ui/constants/billPayErrorMessages';
 import { generateNewPayeeData } from '../../../src/common/testData/generateNewPayeeData';
-
-// test.beforeEach(async ({ registerPage, user, logger }) => {
-//   await registerUser(registerPage, logger, user );
-// });
 
 test('Accounts do not match', async ({
   billPayPage,

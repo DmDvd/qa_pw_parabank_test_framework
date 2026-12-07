@@ -1,5 +1,4 @@
 import { test } from '../../_fixtures/fixtures';
-// import { registerUser } from '../../../src/ui/actions/auth/registerUser';
 import { INVALID_AMOUNT } from '../../../src/ui/constants/invalidData';
 import { INVALID_TRANSACTION_ID } from '../../../src/ui/constants/findTransactionErrorMessages';
 
@@ -8,11 +7,6 @@ const testParameters = [
   { amount: INVALID_AMOUNT.letters, title: 'letters in amount' },
   { amount: INVALID_AMOUNT.specialCharacters, title: 'special characters' },
 ]
-
-// test.beforeEach(async ({ registerPage, user, logger }) => {
-//   await registerUser(registerPage, logger, user);
-// });
-
 
 testParameters.forEach(({ amount, title }) => {
   test(`Find transaction by id with ${title}`, async ({

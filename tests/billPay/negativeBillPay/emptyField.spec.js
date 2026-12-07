@@ -15,10 +15,6 @@ const testParameters = [
   { field: 'amount', message: errors.AMOUNT_REQUIRED },
 ]
  
-// test.beforeEach(async ({ registerPage, user, logger }) => {
-//   await registerUser(registerPage, logger, user );
-// });
-
 testParameters.forEach(({ field, message }) => {
   test(`Bill pay with empty ${field}`, async ({ billPayPage, logger }) => {
     await billPayPage.open();

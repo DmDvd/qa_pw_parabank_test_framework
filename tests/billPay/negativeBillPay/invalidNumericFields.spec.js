@@ -1,5 +1,4 @@
 import { test } from '../../_fixtures/fixtures';
-// import { registerUser } from '../../../src/ui/actions/auth/registerUser';
 import { INVALID_NUMERIC_VALUES } from '../../../src/ui/constants/invalidData'; 
 import { INVALID_NUMBER,
   INVALID_AMOUNT,
@@ -19,10 +18,6 @@ const values = [
   { value: INVALID_NUMERIC_VALUES.specialCharacters, 
     title: 'special characters' },
 ]
-
-// test.beforeEach(async ({ registerPage, user, logger }) => {
-//   await registerUser(registerPage, logger, user);
-// });
 
 fields.forEach(({ field, error, message }) => {
   values.forEach(({ value, title }) => {

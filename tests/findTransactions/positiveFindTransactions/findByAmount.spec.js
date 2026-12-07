@@ -1,5 +1,4 @@
 import { test } from '../../_fixtures/fixtures';
-// import { registerUser } from '../../../src/ui/actions/auth/registerUser';
 import { generateNewPayeeData } from '../../../src/common/testData/generateNewPayeeData';
 import { TRANSFER_AMOUNT } from '../../../src/ui/constants/sumCount';
 import { priceFormatStr } from '../../../src/common/helpers/priceFormatters';
@@ -8,11 +7,8 @@ import { BILL_PAYMENT } from '../../../src/ui/constants/nameTranscation';
 let fromAccount;
 
 test.beforeEach(async ({ 
-  registerPage, 
   openAccountPage, 
-  user, 
-  logger }) => {
-  // await registerUser(registerPage, logger, user);
+}) => {
   await openAccountPage.open();
   fromAccount = await openAccountPage.getFirstFromAccount();
 });
